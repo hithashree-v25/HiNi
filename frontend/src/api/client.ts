@@ -1,11 +1,20 @@
 import axios from 'axios';
 
 const TOKEN_KEY = 'hini_token';
+const API_ORIGIN = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
 
 export const api = axios.create({
-  baseURL: '/api',
+  baseURL: `${API_ORIGIN}/api`,
   withCredentials: true,
 });
+
+export function resolveMediaUrl(fileUrl: string): string {
+  if (!fileUrl) return '';
+  if (fileUrl.startsWith('http://') || fileUrl.startsWith('https://') || fileUrl.startsWith('data:')) {
+    return fileUrl;
+  }
+  return `${API_ORIGIN}${fileUrl.startsWith('/') ? fileUrl : `/${fileUrl}`}`;
+}
 
 api.interceptors.request.use(config => {
   const token = localStorage.getItem(TOKEN_KEY);

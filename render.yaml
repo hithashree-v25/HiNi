@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: hini-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build:shared && npm run build:backend
+    startCommand: npm run start -w backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: PAYMENT_PROVIDER
+        value: simulated
+      - key: EMAIL_PROVIDER
+        value: development
+      - key: SMS_PROVIDER
+        value: development
+      - key: WHATSAPP_PROVIDER
+        value: development
+      - key: STORAGE_PROVIDER
+        value: local

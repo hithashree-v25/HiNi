@@ -6,7 +6,7 @@ import toast from 'react-hot-toast';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { ErrorState, LoadingState, StatusBadge } from '../../components/ui/States';
 import { guestsApi, mediaApi } from '../../api/endpoints';
-import { extractErrorMessage } from '../../api/client';
+import { extractErrorMessage, resolveMediaUrl } from '../../api/client';
 import type { EventRecord, GuestRecord, MediaAssetRecord } from '../../types/api';
 
 export const GuestInvitationPage: React.FC = () => {
@@ -271,7 +271,7 @@ export const GuestInvitationPage: React.FC = () => {
                   {memories.map(m => (
                     <img
                       key={m._id}
-                      src={m.fileUrl}
+                      src={resolveMediaUrl(m.fileUrl)}
                       alt={m.caption || 'Memory'}
                       className="h-28 w-full rounded-lg object-cover"
                     />

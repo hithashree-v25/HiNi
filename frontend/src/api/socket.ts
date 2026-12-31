@@ -8,7 +8,12 @@ export function getSocket(): Socket | null {
   if (!token) return null;
 
   if (!socketInstance) {
-    socketInstance = io('/', {
+    const socketUrl = (
+      import.meta.env.VITE_SOCKET_URL ||
+      import.meta.env.VITE_API_BASE_URL ||
+      '/'
+    ).replace(/\/$/, '') || '/';
+    socketInstance = io(socketUrl, {
       auth: { token },
       withCredentials: true,
       transports: ['websocket', 'polling'],

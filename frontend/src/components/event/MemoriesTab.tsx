@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ImagePlus, Trash2 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { mediaApi } from '../../api/endpoints';
-import { extractErrorMessage } from '../../api/client';
+import { extractErrorMessage, resolveMediaUrl } from '../../api/client';
 import type { MediaAssetRecord } from '../../types/api';
 import { EmptyState } from '../ui/States';
 
@@ -78,7 +78,7 @@ export const MemoriesTab: React.FC<MemoriesTabProps> = ({ eventId, assets, onRef
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {assets.map(asset => (
             <div key={asset._id} className="card-surface overflow-hidden p-0">
-              <img src={asset.fileUrl} alt={asset.caption || 'Event memory'} className="h-48 w-full object-cover" />
+              <img src={resolveMediaUrl(asset.fileUrl)} alt={asset.caption || 'Event memory'} className="h-48 w-full object-cover" />
               <div className="flex items-center justify-between p-3 text-xs">
                 <span className="truncate text-slate-700">{asset.caption || 'Event Highlight'}</span>
                 <button

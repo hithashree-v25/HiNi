@@ -31,7 +31,7 @@ function extractSocketToken(socket: Socket): string | undefined {
 export function configureSocketIO(httpServer: http.Server): SocketIOServer {
   const io = new SocketIOServer(httpServer, {
     cors: {
-      origin: config.clientUrl,
+      origin: config.allowedOrigins,
       credentials: true,
       methods: ['GET', 'POST', 'PUT', 'DELETE']
     }

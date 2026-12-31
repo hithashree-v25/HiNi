@@ -22,11 +22,19 @@ import notificationRoutes from './routes/notifications.js';
 import aiRoutes from './routes/ai.js';
 
 const app = express();
+app.set('trust proxy', 1);
 
 // Security and parser middlewares
 app.use(
   cors({
-    origin: config.clientUrl,
+    origin: (origin, callback) => {
+      if (!origin) return callback(null, true);
+      const normalized = origin.replace(/\/$/, '');
+      if (config.allowedOrigins.includes(normalized) || config.allowedOrigins.includes('*')) {
+        return callback(null, true);
+      }
+      return callback(new Error(`CORS blocked for origin: ${origin}`));
+    },
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization']

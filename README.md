@@ -99,3 +99,19 @@ npm run test:frontend
 | **Email / SMS / WhatsApp** (`notificationAdapter.ts`) | `*_PROVIDER=development` — logs simulated deliveries to console & stores `in_app` records. | Set `EMAIL_PROVIDER`, `SMS_PROVIDER`, `WHATSAPP_PROVIDER` and credentials. |
 | **File Storage** (`storageAdapter.ts`) | `STORAGE_PROVIDER=local` — saves validated uploads into `uploads/` served at `/uploads`. | Configure `STORAGE_PROVIDER=s3` and `S3_*` credentials. |
 | **AI Planning Advisor** (`aiController.ts`) | Deterministic rule-based planning engine (`isSimulated: true`) when `ANTHROPIC_API_KEY` is unset. Never confirms bookings or processes payments automatically. | Set `ANTHROPIC_API_KEY` for live Claude Sonnet responses. |
+
+---
+
+## Production Deployment (MongoDB Atlas + Render + Vercel)
+
+1. **Database (MongoDB Atlas):**
+   - Create a free M0 cluster on MongoDB Atlas, create a database user, allow network access (`0.0.0.0/0` for Render), and copy your `MONGO_URI`.
+   - To seed your Atlas database once: set `MONGO_URI` and `ALLOW_PROD_SEED=true` and run `npm run seed`.
+2. **Backend (Render via `render.yaml`):**
+   - Connect `https://github.com/hithashree-v25/HiNi` on Render as a Blueprint (or Web Service).
+   - Build command: `npm install && npm run build:shared && npm run build:backend`
+   - Start command: `npm run start -w backend`
+   - Set `MONGO_URI` (Atlas URI) and `CLIENT_URL` (your Vercel URL, e.g. `https://hini.vercel.app`).
+3. **Frontend (Vercel via `vercel.json`):**
+   - Import `https://github.com/hithashree-v25/HiNi` on Vercel keeping **Root Directory** as `.` (repository root). Vercel automatically reads `vercel.json` (`buildCommand`: `npm run build:shared && npm run build:frontend`, `outputDirectory`: `frontend/dist`, and SPA rewrites).
+   - Set Environment Variables: `VITE_API_BASE_URL` and `VITE_SOCKET_URL` to your Render backend URL (e.g. `https://hini-backend.onrender.com`).
