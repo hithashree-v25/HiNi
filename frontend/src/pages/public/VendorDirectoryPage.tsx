@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Bookmark, CheckCircle2, MapPin, Search, Star } from 'lucide-react';
-import { SERVICE_CATEGORIES, formatCurrency } from '@nihi/shared';
+import { SERVICE_CATEGORIES, formatCurrency } from '@hini/shared';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, Modal } from '../../components/ui/States';
@@ -103,7 +103,7 @@ export const VendorDirectoryPage: React.FC = () => {
       ) : vendors.length === 0 ? (
         <EmptyState
           title="No matching vendors found"
-          description="Try clearing the city or category filter to view all active NiHi partners."
+          description="Try clearing the city or category filter to view all active HiNi partners."
         />
       ) : (
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">

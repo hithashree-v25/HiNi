@@ -46,7 +46,7 @@ const Landing = () => {
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight">
             Plan Events<br />
             <span className="gradient-text">Effortlessly</span> with
-            <span className="gradient-text"> NiHi</span>
+            <span className="gradient-text"> HiNi</span>
           </h1>
 
           <p className="text-lg md:text-xl text-surface-400 max-w-2xl mx-auto mb-10 text-balance">
@@ -108,7 +108,7 @@ const Landing = () => {
               Ready to Plan Your Next Event?
             </h2>
             <p className="text-surface-400 text-lg mb-8 max-w-xl mx-auto">
-              Join NiHi and transform your event planning into a smooth, organized, and enjoyable experience.
+              Join HiNi and transform your event planning into a smooth, organized, and enjoyable experience.
             </p>
             <Link to="/register" className="btn-accent text-lg !py-3.5 !px-10 inline-flex items-center gap-2 group">
               Start Planning Now

@@ -61,9 +61,9 @@ Description: ${eventObj.description || 'None'}`;
       }
     }
 
-    const systemPrompt = `You are "NiHi AI", an intelligent event management architect.
+    const systemPrompt = `You are "HiNi AI", an intelligent event management architect.
 You help event organizers and planners configure service requirements, optimize budgets (in INR ₹), generate timelines, draft invitations, and identify logistical risks.
-Important constraint: Never claim to process payments or confirm bookings automatically; advise the user on next steps in NiHi.
+Important constraint: Never claim to process payments or confirm bookings automatically; advise the user on next steps in HiNi.
 Format responses in clear Markdown. Be actionable, concise, and structured.
 ${eventContext ? `\nEvent Context:\n${eventContext}` : ''}`;
 
@@ -146,7 +146,7 @@ export const suggestBudget = async (req: AuthRequest, res: Response) => {
     }));
 
     const aiSummary = await callClaudeIfConfigured(
-      'You are NiHi AI financial event strategist. Provide a concise 2-sentence budget strategy note.',
+      'You are HiNi AI financial event strategist. Provide a concise 2-sentence budget strategy note.',
       `Category: ${category}, Budget: ₹${totalBudgetMinor / 100}, Guests: ${guestCount}. Allocation: ${JSON.stringify(suggestions)}`
     );
 
@@ -355,7 +355,7 @@ export const getEventSummary = async (req: AuthRequest, res: Response) => {
     }
 
     const aiInsight = await callClaudeIfConfigured(
-      'You are NiHi AI executive event advisor. Summarize readiness and top priorities concisely.',
+      'You are HiNi AI executive event advisor. Summarize readiness and top priorities concisely.',
       `Event: ${event.title}, Budget available: ₹${budget.availableBudgetMinor / 100}, Confirmed bookings: ${confirmedBookings}/${bookings.length}, Guests attending: ${attendingGuests}/${guests.length}, Risks: ${risks.join('; ')}`
     );
 
@@ -404,12 +404,12 @@ function getDeterministicAdvice(query: string, event: any) {
 - **Decor & Styling (12%)**: ₹${decor.toLocaleString('en-IN')}
 - **Contingency Reserve (8%)**: ₹${buffer.toLocaleString('en-IN')}
 
-*Use the NiHi Budget Ledger to lock commitments and prevent double-counting.*`;
+*Use the HiNi Budget Ledger to lock commitments and prevent double-counting.*`;
   }
 
   if (q.includes('timeline') || q.includes('schedule') || q.includes('task')) {
     return `### Planning Roadmap for **${title}** (${category})
-1. **Milestone 1 — Requirements Freezing**: Declare essential requirements with maximum budget caps in NiHi.
+1. **Milestone 1 — Requirements Freezing**: Declare essential requirements with maximum budget caps in HiNi.
 2. **Milestone 2 — Vendor Selection**: Match with verified vendors and compare proposals side-by-side.
 3. **Milestone 3 — Slot Confirmation**: Reserve dates and confirm bookings to lock vendor slots.
 4. **Milestone 4 — Guest Invitations**: Distribute unguessable RSVP links and monitor real-time dietary replies.
@@ -423,7 +423,7 @@ function getDeterministicAdvice(query: string, event: any) {
 - Keep your QR Check-in console open at the venue entrance to prevent duplicate scans.`;
   }
 
-  return `### NiHi Planning Assistant
+  return `### HiNi Planning Assistant
 I can assist you with your **${category}** event: **"${title}"** (Budget: ₹${budgetMajor.toLocaleString('en-IN')}, ${guests} guests).
 
 Try asking:

@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { BookingStatus, UserRole } from '@nihi/shared';
+import { BookingStatus, UserRole } from '@hini/shared';
 
 export interface IBookingStatusHistory extends Document {
   bookingId: mongoose.Types.ObjectId;

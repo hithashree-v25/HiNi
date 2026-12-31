@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Calendar, CheckCircle2, Edit3, MapPin, Users, XCircle } from 'lucide-react';
-import { formatCurrency, toMinorUnits } from '@nihi/shared';
+import { formatCurrency, toMinorUnits } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { ErrorState, LoadingState, Modal, StatusBadge } from '../../components/ui/States';

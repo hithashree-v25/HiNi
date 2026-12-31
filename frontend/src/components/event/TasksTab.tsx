@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { AlertTriangle, CheckCircle2, Circle, Plus, Trash2 } from 'lucide-react';
-import { taskSchema } from '@nihi/shared';
+import { taskSchema } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { tasksApi } from '../../api/endpoints';
 import { extractErrorMessage } from '../../api/client';
@@ -114,7 +114,7 @@ export const TasksTab: React.FC<TasksTabProps> = ({ eventId, tasks, alerts, onRe
       {tasks.length === 0 ? (
         <EmptyState
           title="No tasks yet"
-          description="Add milestones manually or use the NiHi AI Advisor to generate a checklist."
+          description="Add milestones manually or use the HiNi AI Advisor to generate a checklist."
         />
       ) : (
         <div className="card-surface divide-y divide-surface-100 p-0">

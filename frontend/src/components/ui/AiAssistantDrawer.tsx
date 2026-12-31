@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Sparkles, Send, X, CheckCircle2, AlertTriangle } from 'lucide-react';
 import { aiApi, tasksApi } from '../../api/endpoints';
-import { formatCurrency } from '@nihi/shared';
+import { formatCurrency } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { extractErrorMessage } from '../../api/client';
 
@@ -22,8 +22,8 @@ export const AiAssistantDrawer: React.FC<AiAssistantDrawerProps> = ({
     {
       role: 'assistant',
       content: eventTitle
-        ? `Hello! I'm NiHi AI. Ask me about budgeting, vendor strategy, checklists, or invitations for **${eventTitle}**. (Advisory only — bookings and payments always require your confirmation.)`
-        : "Hello! I'm NiHi AI. Ask me anything about event planning, budgeting, or timelines.",
+        ? `Hello! I'm HiNi AI. Ask me about budgeting, vendor strategy, checklists, or invitations for **${eventTitle}**. (Advisory only — bookings and payments always require your confirmation.)`
+        : "Hello! I'm HiNi AI. Ask me anything about event planning, budgeting, or timelines.",
     },
   ]);
   const [input, setInput] = useState('');
@@ -141,7 +141,7 @@ export const AiAssistantDrawer: React.FC<AiAssistantDrawerProps> = ({
         className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 rounded-full bg-navy-900 px-4 py-3 text-sm font-semibold text-ivory-50 shadow-xl ring-2 ring-gold-400/50 transition hover:bg-navy-800"
       >
         <Sparkles className="h-4 w-4 text-gold-400" />
-        NiHi AI Advisor
+        HiNi AI Advisor
       </button>
 
       {open && (
@@ -151,7 +151,7 @@ export const AiAssistantDrawer: React.FC<AiAssistantDrawerProps> = ({
               <div className="flex items-center gap-2.5">
                 <Sparkles className="h-5 w-5 text-gold-400" />
                 <div>
-                  <h3 className="text-sm font-semibold">NiHi Planning Advisor</h3>
+                  <h3 className="text-sm font-semibold">HiNi Planning Advisor</h3>
                   <p className="text-[11px] text-ivory-200/70">
                     {isSimulated ? 'Deterministic Planning Engine' : 'Advisory AI Assistant'}
                   </p>

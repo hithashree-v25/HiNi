@@ -9,7 +9,7 @@ import { Task } from '../models/Task.js';
 import { AuditLog } from '../models/AuditLog.js';
 import { financialService } from './financialService.js';
 import { notificationAdapter } from '../adapters/notificationAdapter.js';
-import { validateBookingTransition, UserRole } from '@nihi/shared';
+import { validateBookingTransition, UserRole } from '@hini/shared';
 
 export class EventDependencyService {
   /**

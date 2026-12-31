@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { TaskStatus, TaskPriority } from '@nihi/shared';
+import { TaskStatus, TaskPriority } from '@hini/shared';
 
 export interface ITask extends Document {
   eventId: mongoose.Types.ObjectId;

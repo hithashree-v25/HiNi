@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { ProposalStatus } from '@nihi/shared';
+import { ProposalStatus } from '@hini/shared';
 
 export interface IProposal extends Document {
   organizationId: mongoose.Types.ObjectId;

@@ -2,7 +2,7 @@ import { Router } from 'express';
 import { register, login, getMe, logout } from '../controllers/authController.js';
 import { authenticate } from '../middleware/auth.js';
 import { validateBody } from '../middleware/validate.js';
-import { registerSchema, loginSchema } from '@nihi/shared';
+import { registerSchema, loginSchema } from '@hini/shared';
 
 const router = Router();
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { registerSchema, UserRole } from '@nihi/shared';
+import { registerSchema, UserRole } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { useAuth, getDefaultDashboardPath } from '../../context/AuthContext';
@@ -61,7 +61,7 @@ export const RegisterPage: React.FC = () => {
       <div className="mx-auto max-w-lg px-4 py-14">
         <div className="rounded-2xl border border-ivory-200 bg-white p-8 shadow-soft">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-700">Get Started</p>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-navy-950">Create your NiHi account</h1>
+          <h1 className="mt-1 font-serif text-3xl font-bold text-navy-950">Create your HiNi account</h1>
           <p className="mt-1 text-sm text-slate-600">Select the workspace tailored to how you participate.</p>
 
           {formError && (

@@ -5,7 +5,7 @@ import { BudgetLedgerEntry } from '../models/BudgetLedgerEntry.js';
 import { Booking } from '../models/Booking.js';
 import { Payment } from '../models/Payment.js';
 import { Refund } from '../models/Refund.js';
-import { calculateBudgetSummary, BudgetSummary, LedgerEntryType } from '@nihi/shared';
+import { calculateBudgetSummary, BudgetSummary, LedgerEntryType } from '@hini/shared';
 
 export class FinancialService {
   /**

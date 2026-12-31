@@ -2,7 +2,7 @@ import React from 'react';
 import { Navigate } from 'react-router-dom';
 import { useAuth, getDefaultDashboardPath } from '../../context/AuthContext';
 import { LoadingState } from '../ui/States';
-import type { UserRole } from '@nihi/shared';
+import type { UserRole } from '@hini/shared';
 
 interface ProtectedRouteProps {
   allowedRoles?: UserRole[];

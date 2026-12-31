@@ -5,7 +5,7 @@ import { Guest, IGuest } from '../models/Guest.js';
 import { RSVP } from '../models/RSVP.js';
 import { CheckIn } from '../models/CheckIn.js';
 import { Event } from '../models/Event.js';
-import { RsvpStatus } from '@nihi/shared';
+import { RsvpStatus } from '@hini/shared';
 
 export class GuestService {
   /**

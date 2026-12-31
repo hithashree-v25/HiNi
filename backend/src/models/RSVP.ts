@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { RsvpStatus } from '@nihi/shared';
+import { RsvpStatus } from '@hini/shared';
 
 export interface IRSVP extends Document {
   eventId: mongoose.Types.ObjectId;

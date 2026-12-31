@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { eventSchema, toMinorUnits } from '@nihi/shared';
+import { eventSchema, toMinorUnits } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { eventsApi, organizationsApi } from '../../api/endpoints';

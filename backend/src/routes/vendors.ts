@@ -13,7 +13,7 @@ import {
 import { authenticate } from '../middleware/auth.js';
 import { requireRole } from '../middleware/rbac.js';
 import { validateBody } from '../middleware/validate.js';
-import { vendorPackageSchema } from '@nihi/shared';
+import { vendorPackageSchema } from '@hini/shared';
 
 const router = Router();
 

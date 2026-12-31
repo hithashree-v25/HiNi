@@ -7,9 +7,9 @@ import app from '../src/app.js';
 import { configureSocketIO } from '../src/server.js';
 import { Booking } from '../src/models/Booking.js';
 
-const TEST_MONGO_URI = 'mongodb://127.0.0.1:27017/nihi_test';
+const TEST_MONGO_URI = 'mongodb://127.0.0.1:27017/hini_test';
 
-describe('NiHi Platform Backend Integration Suite', () => {
+describe('HiNi Platform Backend Integration Suite', () => {
   let organizerToken = '';
   let otherOrganizerToken = '';
   let plannerToken = '';
@@ -56,7 +56,7 @@ describe('NiHi Platform Backend Integration Suite', () => {
     it('registers an individual organizer, a second organizer, a planner, and a vendor', async () => {
       const orgRes = await request(app).post('/api/auth/register').send({
         name: 'Aditi Organizer',
-        email: 'aditi.test@nihi.com',
+        email: 'aditi.test@hini.com',
         password: 'Password123!',
         role: 'individual_organizer'
       });
@@ -66,7 +66,7 @@ describe('NiHi Platform Backend Integration Suite', () => {
 
       const otherRes = await request(app).post('/api/auth/register').send({
         name: 'Other Organizer',
-        email: 'other.test@nihi.com',
+        email: 'other.test@hini.com',
         password: 'Password123!',
         role: 'individual_organizer'
       });
@@ -75,7 +75,7 @@ describe('NiHi Platform Backend Integration Suite', () => {
 
       const planRes = await request(app).post('/api/auth/register').send({
         name: 'Vikram Planner',
-        email: 'vikram.test@nihi.com',
+        email: 'vikram.test@hini.com',
         password: 'Password123!',
         role: 'professional_planner'
       });
@@ -85,7 +85,7 @@ describe('NiHi Platform Backend Integration Suite', () => {
 
       const vendRes = await request(app).post('/api/auth/register').send({
         name: 'Saffron Catering',
-        email: 'vendor.test@nihi.com',
+        email: 'vendor.test@hini.com',
         password: 'Password123!',
         role: 'vendor'
       });
@@ -96,20 +96,20 @@ describe('NiHi Platform Backend Integration Suite', () => {
     it('rejects duplicate registration and invalid login', async () => {
       const dup = await request(app).post('/api/auth/register').send({
         name: 'Dup',
-        email: 'aditi.test@nihi.com',
+        email: 'aditi.test@hini.com',
         password: 'Password123!',
         role: 'individual_organizer'
       });
       expect(dup.status).toBe(409);
 
       const badLogin = await request(app).post('/api/auth/login').send({
-        email: 'aditi.test@nihi.com',
+        email: 'aditi.test@hini.com',
         password: 'WrongPassword!'
       });
       expect(badLogin.status).toBe(401);
 
       const okLogin = await request(app).post('/api/auth/login').send({
-        email: 'aditi.test@nihi.com',
+        email: 'aditi.test@hini.com',
         password: 'Password123!'
       });
       expect(okLogin.status).toBe(200);

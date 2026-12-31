@@ -67,7 +67,7 @@ const AIChatbot = () => {
           setMessages([
             {
               role: 'assistant',
-              content: `Hi! I am your **NiHi AI** planner. 🌟 I've loaded the context for **"${title}"** (${type}).\n\nHow can I assist you with your timeline, budget breakdown, or checklist coordination today?`
+              content: `Hi! I am your **HiNi AI** planner. 🌟 I've loaded the context for **"${title}"** (${type}).\n\nHow can I assist you with your timeline, budget breakdown, or checklist coordination today?`
             }
           ]);
         } catch {
@@ -75,7 +75,7 @@ const AIChatbot = () => {
           setMessages([
             {
               role: 'assistant',
-              content: "Hi! I am your **NiHi AI** planning assistant. 🌟\n\nHow can I help you plan your next event? Ask me about timelines, budget allocations, or managing vendor checklists!"
+              content: "Hi! I am your **HiNi AI** planning assistant. 🌟\n\nHow can I help you plan your next event? Ask me about timelines, budget allocations, or managing vendor checklists!"
             }
           ]);
         }
@@ -85,7 +85,7 @@ const AIChatbot = () => {
       setMessages([
         {
           role: 'assistant',
-          content: "Hi! I am your **NiHi AI** planning assistant. 🌟\n\nHow can I help you plan your next event? Ask me about timelines, budget allocations, or managing vendor checklists!"
+          content: "Hi! I am your **HiNi AI** planning assistant. 🌟\n\nHow can I help you plan your next event? Ask me about timelines, budget allocations, or managing vendor checklists!"
         }
       ]);
     }
@@ -245,7 +245,7 @@ const AIChatbot = () => {
                   <HiSparkles className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-white text-sm">NiHi Planning Assistant</h3>
+                  <h3 className="font-bold text-white text-sm">HiNi Planning Assistant</h3>
                   <p className="text-xs text-indigo-200 flex items-center gap-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                     Powered by Claude AI

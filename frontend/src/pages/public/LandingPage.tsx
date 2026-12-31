@@ -98,7 +98,7 @@ export const LandingPage: React.FC = () => {
               Orchestrate unforgettable events with financial and operational clarity.
             </h1>
             <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-lg">
-              NiHi unites individual hosts, professional planning studios, verified vendors, and guests in a single
+              HiNi unites individual hosts, professional planning studios, verified vendors, and guests in a single
               connected architecture — from requirement matching and quotation approvals to live QR check-in.
             </p>
             <div className="mt-9 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
@@ -189,7 +189,7 @@ export const LandingPage: React.FC = () => {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-700">Workflow</p>
-            <h2 className="mt-2 font-serif text-3xl font-bold text-navy-950 sm:text-4xl">How NiHi works</h2>
+            <h2 className="mt-2 font-serif text-3xl font-bold text-navy-950 sm:text-4xl">How HiNi works</h2>
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">

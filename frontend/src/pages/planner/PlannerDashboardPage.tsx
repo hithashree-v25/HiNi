@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Bookmark, Calendar, Copy, Plus, Users, ArrowRight } from 'lucide-react';
-import { formatCurrency } from '@nihi/shared';
+import { formatCurrency } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, Modal, StatusBadge } from '../../components/ui/States';

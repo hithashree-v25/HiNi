@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { EventCategory, EventStatus, LocationInfo } from '@nihi/shared';
+import { EventCategory, EventStatus, LocationInfo } from '@hini/shared';
 
 export interface IEvent extends Document {
   title: string;

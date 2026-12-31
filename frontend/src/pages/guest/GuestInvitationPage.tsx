@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { useParams } from 'react-router-dom';
 import { Calendar, CheckCircle2, ImagePlus, MapPin, QrCode } from 'lucide-react';
-import { guestRsvpSchema } from '@nihi/shared';
+import { guestRsvpSchema } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { ErrorState, LoadingState, StatusBadge } from '../../components/ui/States';

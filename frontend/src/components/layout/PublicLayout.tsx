@@ -24,10 +24,10 @@ export const PublicLayout: React.FC<{ children: React.ReactNode }> = ({ children
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
           <Link to="/" className="flex items-center gap-2.5">
             <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-navy-950 font-serif text-xl font-bold text-gold-400">
-              N
+              H
             </span>
             <div>
-              <span className="font-serif text-2xl font-bold tracking-tight text-navy-950">NiHi</span>
+              <span className="font-serif text-2xl font-bold tracking-tight text-navy-950">HiNi</span>
               <span className="ml-2 hidden text-[11px] uppercase tracking-[0.2em] text-gold-600 sm:inline">
                 Event Architecture
               </span>
@@ -108,7 +108,7 @@ export const PublicLayout: React.FC<{ children: React.ReactNode }> = ({ children
       <footer className="border-t border-ivory-200 bg-ivory-100/70 py-10">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-4 text-xs text-slate-600 sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <div>
-            <span className="font-serif text-lg font-bold text-navy-950">NiHi</span>
+            <span className="font-serif text-lg font-bold text-navy-950">HiNi</span>
             <span className="ml-2">One Event. One Connected System.</span>
           </div>
           <div className="flex gap-6">

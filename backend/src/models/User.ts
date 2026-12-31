@@ -1,6 +1,6 @@
 import mongoose, { Document, Schema } from 'mongoose';
 import bcrypt from 'bcryptjs';
-import { UserRole } from '@nihi/shared';
+import { UserRole } from '@hini/shared';
 
 export interface IUser extends Document {
   name: string;

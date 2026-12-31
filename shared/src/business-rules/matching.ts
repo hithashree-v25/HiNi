@@ -121,7 +121,7 @@ export function evaluateVendorCandidate(
   let reliability = 70;
   if (candidate.isVerified) {
     reliability += 20;
-    reasons.push('Verified NiHi Pro Partner with authenticated credentials');
+    reasons.push('Verified HiNi Pro Partner with authenticated credentials');
   }
   if (candidate.reviewCount >= 10) {
     reliability += 10;

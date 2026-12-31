@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { ServiceCategory } from '@nihi/shared';
+import { ServiceCategory } from '@hini/shared';
 
 export interface IBudgetAllocation extends Document {
   eventId: mongoose.Types.ObjectId;

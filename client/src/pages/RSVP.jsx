@@ -230,7 +230,7 @@ const RSVP = () => {
               </div>
             )}
             <div className="mt-8 pt-4 border-t border-white/5">
-              <span className="text-[10px] text-surface-500 uppercase tracking-widest">NiHi Event platform</span>
+              <span className="text-[10px] text-surface-500 uppercase tracking-widest">HiNi Event platform</span>
             </div>
           </motion.div>
         )}

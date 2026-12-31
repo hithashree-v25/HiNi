@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { BookingStatus, AvailabilitySlot, PaymentStatus } from '@nihi/shared';
+import { BookingStatus, AvailabilitySlot, PaymentStatus } from '@hini/shared';
 
 export interface IQuotationItem {
   label: string;

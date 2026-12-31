@@ -14,7 +14,7 @@ import {
   formatCurrency,
   toMinorUnits,
   requirementSchema,
-} from '@nihi/shared';
+} from '@hini/shared';
 import toast from 'react-hot-toast';
 import { bookingsApi, matchingApi, requirementsApi } from '../../api/endpoints';
 import { extractErrorMessage } from '../../api/client';
@@ -168,7 +168,7 @@ export const VendorsAndBookingsTab: React.FC<VendorsAndBookingsTabProps> = ({
         {requirements.length === 0 ? (
           <EmptyState
             title="No service requirements defined"
-            description="Add categories like Venue, Catering, or Photography to match with eligible NiHi vendors."
+            description="Add categories like Venue, Catering, or Photography to match with eligible HiNi vendors."
           />
         ) : (
           <div className="grid gap-4 md:grid-cols-2">

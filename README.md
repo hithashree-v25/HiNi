@@ -1,16 +1,16 @@
-# NiHi — Complete Full-Stack Event Management Platform
+# HiNi — Complete Full-Stack Event Management Platform
 
 **One Event. One Connected System.**
 
-NiHi is a TypeScript monorepo platform uniting **Individual Organizers**, **Professional Planners**, **Verified Vendors**, and **Account-Free Guests** around a synchronized event lifecycle, state-machine-enforced vendor bookings, and an immutable financial ledger.
+HiNi is a TypeScript monorepo platform uniting **Individual Organizers**, **Professional Planners**, **Verified Vendors**, and **Account-Free Guests** around a synchronized event lifecycle, state-machine-enforced vendor bookings, and an immutable financial ledger.
 
 ---
 
 ## Architecture
 
-- `shared/` (`@nihi/shared`): Shared TypeScript domain types, constants, Zod validation schemas, financial arithmetic, vendor matching rules, and booking state machine.
-- `backend/` (`nihi-backend`): Express + Socket.IO + Mongoose API with JWT/cookie authentication, RBAC and IDOR resource checks, modular payment/messaging/storage adapters, AI advisory endpoints, and Vitest + Supertest integration tests.
-- `frontend/` (`nihi-frontend`): React + TypeScript + Vite + Tailwind CSS application implementing all five user experiences with shared Zod form validation.
+- `shared/` (`@hini/shared`): Shared TypeScript domain types, constants, Zod validation schemas, financial arithmetic, vendor matching rules, and booking state machine.
+- `backend/` (`hini-backend`): Express + Socket.IO + Mongoose API with JWT/cookie authentication, RBAC and IDOR resource checks, modular payment/messaging/storage adapters, AI advisory endpoints, and Vitest + Supertest integration tests.
+- `frontend/` (`hini-frontend`): React + TypeScript + Vite + Tailwind CSS application implementing all five user experiences with shared Zod form validation.
 - `client/` & `server/`: Preserved legacy JavaScript prototype.
 
 ---
@@ -18,7 +18,7 @@ NiHi is a TypeScript monorepo platform uniting **Individual Organizers**, **Prof
 ## Prerequisites
 
 - **Node.js** 20+ and **npm**
-- **MongoDB** running locally (`mongodb://127.0.0.1:27017/nihi`) or a MongoDB Atlas connection string
+- **MongoDB** running locally (`mongodb://127.0.0.1:27017/hini`) or a MongoDB Atlas connection string
 
 ---
 
@@ -40,7 +40,7 @@ cp .env.example backend/.env
 3. Review `.env` / `backend/.env` values:
    - `PORT=5000`
    - `CLIENT_URL=http://localhost:5173`
-   - `MONGO_URI=mongodb://127.0.0.1:27017/nihi`
+   - `MONGO_URI=mongodb://127.0.0.1:27017/hini`
    - `JWT_SECRET=<your-secret>`
    - Optional production provider keys (`ANTHROPIC_API_KEY`, `RAZORPAY_*`, `SMTP_*`, `TWILIO_*`, `WHATSAPP_*`, `S3_*`).
 
@@ -66,10 +66,10 @@ npm run dev:frontend
 - **Backend Health Check**: `http://localhost:5000/api/health`
 
 ### Seeded Development Accounts (Password: `Password123!`)
-- **Individual Organizer**: `organizer@nihi.com`
-- **Professional Planner**: `planner@nihi.com`
+- **Individual Organizer**: `organizer@hini.com`
+- **Professional Planner**: `planner@hini.com`
 - **Vendor Partner**: `catering@saffronroyal.com`
-- **Guest Account**: `guest@nihi.com` (Note: Guest RSVP links at `/invitation/:token` require no account login.)
+- **Guest Account**: `guest@hini.com` (Note: Guest RSVP links at `/invitation/:token` require no account login.)
 
 ---
 

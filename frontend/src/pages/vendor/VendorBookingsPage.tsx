@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { CheckCircle2, FileText, XCircle } from 'lucide-react';
-import { formatCurrency, quotationSubmitSchema, toMinorUnits } from '@nihi/shared';
+import { formatCurrency, quotationSubmitSchema, toMinorUnits } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, Modal, StatusBadge } from '../../components/ui/States';

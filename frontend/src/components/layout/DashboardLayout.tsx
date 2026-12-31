@@ -82,10 +82,10 @@ export const DashboardLayout: React.FC<{
         <div className="flex items-center justify-between border-b border-navy-800 px-5 py-5">
           <Link to="/" className="flex items-center gap-2.5">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gold-500 font-serif text-lg font-bold text-navy-950">
-              N
+              H
             </span>
             <div>
-              <p className="font-serif text-xl font-bold text-ivory-50">NiHi</p>
+              <p className="font-serif text-xl font-bold text-ivory-50">HiNi</p>
               <p className="text-[10px] uppercase tracking-[0.18em] text-gold-300">
                 {user?.role.replace('_', ' ')}
               </p>

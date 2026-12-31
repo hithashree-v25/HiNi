@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { useParams } from 'react-router-dom';
 import { CheckCircle2, MessageSquareWarning, XCircle } from 'lucide-react';
-import { formatCurrency } from '@nihi/shared';
+import { formatCurrency } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { ErrorState, LoadingState, StatusBadge } from '../../components/ui/States';

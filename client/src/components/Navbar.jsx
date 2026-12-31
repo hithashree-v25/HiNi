@@ -23,7 +23,7 @@ const Navbar = ({ onMenuToggle }) => {
               <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center font-bold text-white text-lg group-hover:scale-110 transition-transform">
                 N
               </div>
-              <span className="text-xl font-bold gradient-text">NiHi</span>
+              <span className="text-xl font-bold gradient-text">HiNi</span>
             </Link>
           </div>
 

@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, Package, Save, Store } from 'lucide-react';
-import { SERVICE_CATEGORIES, formatCurrency } from '@nihi/shared';
+import { SERVICE_CATEGORIES, formatCurrency } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { ErrorState, LoadingState } from '../../components/ui/States';

@@ -101,7 +101,7 @@ const startServer = async () => {
   try {
     await connectDB();
     server.listen(config.port, () => {
-      console.log(`🚀 NiHi Backend Server running on port ${config.port} (${config.nodeEnv})`);
+      console.log(`🚀 HiNi Backend Server running on port ${config.port} (${config.nodeEnv})`);
       console.log(`🌐 Client URL: ${config.clientUrl}`);
     });
   } catch (error: any) {

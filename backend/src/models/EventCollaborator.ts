@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { CollaboratorRole } from '@nihi/shared';
+import { CollaboratorRole } from '@hini/shared';
 
 export interface IEventCollaborator extends Document {
   eventId: mongoose.Types.ObjectId;

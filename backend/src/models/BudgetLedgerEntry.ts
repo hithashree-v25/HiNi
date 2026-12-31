@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { LedgerEntryType } from '@nihi/shared';
+import { LedgerEntryType } from '@hini/shared';
 
 export interface IBudgetLedgerEntry extends Document {
   eventId: mongoose.Types.ObjectId;

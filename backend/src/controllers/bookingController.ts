@@ -11,7 +11,7 @@ import { EventRequirement } from '../models/EventRequirement.js';
 import { Proposal } from '../models/Proposal.js';
 import { eventDependencyService } from '../services/eventDependencyService.js';
 import { notificationAdapter } from '../adapters/notificationAdapter.js';
-import { validateBookingTransition, BookingStatus } from '@nihi/shared';
+import { validateBookingTransition, BookingStatus } from '@hini/shared';
 
 async function checkAndExpireQuotation(booking: any): Promise<boolean> {
   if (

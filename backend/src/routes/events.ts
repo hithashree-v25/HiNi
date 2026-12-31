@@ -11,7 +11,7 @@ import {
 import { authenticate } from '../middleware/auth.js';
 import { requireEventAccess } from '../middleware/rbac.js';
 import { validateBody } from '../middleware/validate.js';
-import { eventSchema } from '@nihi/shared';
+import { eventSchema } from '@hini/shared';
 
 const router = Router();
 

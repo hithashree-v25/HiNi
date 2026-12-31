@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, MapPin, Plus, Users, ArrowRight } from 'lucide-react';
-import { formatCurrency } from '@nihi/shared';
+import { formatCurrency } from '@hini/shared';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, StatusBadge } from '../../components/ui/States';
 import { AiAssistantDrawer } from '../../components/ui/AiAssistantDrawer';

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { loginSchema } from '@nihi/shared';
+import { loginSchema } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { PublicLayout } from '../../components/layout/PublicLayout';
 import { useAuth, getDefaultDashboardPath } from '../../context/AuthContext';
@@ -45,7 +45,7 @@ export const LoginPage: React.FC = () => {
       <div className="mx-auto flex max-w-md flex-col justify-center px-4 py-16">
         <div className="rounded-2xl border border-ivory-200 bg-white p-8 shadow-soft">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-700">Welcome Back</p>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-navy-950">Sign in to NiHi</h1>
+          <h1 className="mt-1 font-serif text-3xl font-bold text-navy-950">Sign in to HiNi</h1>
           <p className="mt-1 text-sm text-slate-600">Access your organizer, planner, or vendor workspace.</p>
 
           {formError && (
@@ -91,14 +91,14 @@ export const LoginPage: React.FC = () => {
             <div className="mt-2 grid grid-cols-3 gap-2">
               <button
                 type="button"
-                onClick={() => fillDemo('organizer@nihi.com')}
+                onClick={() => fillDemo('organizer@hini.com')}
                 className="rounded-md border border-ivory-300 bg-white px-2 py-1.5 text-[11px] font-medium text-navy-900 hover:bg-ivory-100"
               >
                 Organizer
               </button>
               <button
                 type="button"
-                onClick={() => fillDemo('planner@nihi.com')}
+                onClick={() => fillDemo('planner@hini.com')}
                 className="rounded-md border border-ivory-300 bg-white px-2 py-1.5 text-[11px] font-medium text-navy-900 hover:bg-ivory-100"
               >
                 Planner
@@ -114,7 +114,7 @@ export const LoginPage: React.FC = () => {
           </div>
 
           <p className="mt-6 text-center text-xs text-slate-600">
-            New to NiHi?{' '}
+            New to HiNi?{' '}
             <Link to="/register" className="font-semibold text-gold-700 hover:underline">
               Create an account
             </Link>

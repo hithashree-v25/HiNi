@@ -44,7 +44,7 @@ app.use('/uploads', express.static(path.resolve(process.cwd(), config.storageLoc
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    app: 'NiHi Event Management Platform API',
+    app: 'HiNi Event Management Platform API',
     version: '1.0.0',
     environment: config.nodeEnv,
     timestamp: new Date().toISOString()

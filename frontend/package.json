@@ -1,5 +1,5 @@
 {
-  "name": "nihi-frontend",
+  "name": "hini-frontend",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@nihi/shared": "*",
+    "@hini/shared": "*",
     "axios": "^1.7.2",
     "canvas-confetti": "^1.9.4",
     "framer-motion": "^11.3.19",

@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Copy, ExternalLink, Plus } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { toMinorUnits } from '@nihi/shared';
+import { toMinorUnits } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, Modal, StatusBadge } from '../../components/ui/States';

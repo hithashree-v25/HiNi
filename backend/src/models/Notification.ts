@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { NotificationChannel, NotificationStatus } from '@nihi/shared';
+import { NotificationChannel, NotificationStatus } from '@hini/shared';
 
 export interface INotification extends Document {
   recipientUserId: mongoose.Types.ObjectId;

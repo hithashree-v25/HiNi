@@ -1,7 +1,7 @@
 import { Response, NextFunction } from 'express';
 import mongoose from 'mongoose';
 import { AuthRequest } from './auth.js';
-import { UserRole } from '@nihi/shared';
+import { UserRole } from '@hini/shared';
 import { IUser } from '../models/User.js';
 import { Event } from '../models/Event.js';
 import { EventCollaborator } from '../models/EventCollaborator.js';

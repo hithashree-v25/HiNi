@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { ServiceCategory, VendorStatus } from '@nihi/shared';
+import { ServiceCategory, VendorStatus } from '@hini/shared';
 
 export interface IVendor extends Document {
   userId: mongoose.Types.ObjectId;

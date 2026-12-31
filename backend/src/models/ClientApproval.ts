@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { ClientApprovalStatus } from '@nihi/shared';
+import { ClientApprovalStatus } from '@hini/shared';
 
 export interface IClientApproval extends Document {
   proposalId: mongoose.Types.ObjectId;

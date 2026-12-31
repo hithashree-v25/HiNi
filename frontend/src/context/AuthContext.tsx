@@ -3,7 +3,7 @@ import { authApi } from '../api/endpoints';
 import { setAuthToken, getAuthToken } from '../api/client';
 import { disconnectSocket } from '../api/socket';
 import type { AuthUser } from '../types/api';
-import type { UserRole } from '@nihi/shared';
+import type { UserRole } from '@hini/shared';
 
 interface AuthContextValue {
   user: AuthUser | null;

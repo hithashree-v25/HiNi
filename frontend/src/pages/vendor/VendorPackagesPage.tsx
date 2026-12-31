@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
-import { SERVICE_CATEGORIES, formatCurrency, toMinorUnits, vendorPackageSchema } from '@nihi/shared';
+import { SERVICE_CATEGORIES, formatCurrency, toMinorUnits, vendorPackageSchema } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { DashboardLayout } from '../../components/layout/DashboardLayout';
 import { EmptyState, ErrorState, LoadingState, Modal } from '../../components/ui/States';

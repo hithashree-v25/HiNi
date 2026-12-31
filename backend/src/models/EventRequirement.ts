@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { ServiceCategory, RequirementPriority, RequirementStatus } from '@nihi/shared';
+import { ServiceCategory, RequirementPriority, RequirementStatus } from '@hini/shared';
 
 export interface IEventRequirement extends Document {
   eventId: mongoose.Types.ObjectId;

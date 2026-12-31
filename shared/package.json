@@ -1,7 +1,7 @@
 {
-  "name": "@nihi/shared",
+  "name": "@hini/shared",
   "version": "1.0.0",
-  "description": "Shared types, schemas, constants, and business rules for NiHi platform",
+  "description": "Shared types, schemas, constants, and business rules for HiNi platform",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {

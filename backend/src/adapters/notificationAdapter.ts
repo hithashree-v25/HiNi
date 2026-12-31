@@ -1,4 +1,4 @@
-import { NotificationChannel, NotificationStatus } from '@nihi/shared';
+import { NotificationChannel, NotificationStatus } from '@hini/shared';
 import { Notification } from '../models/Notification.js';
 import mongoose from 'mongoose';
 import { config } from '../config/env.js';

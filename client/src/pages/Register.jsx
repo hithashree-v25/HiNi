@@ -21,7 +21,7 @@ const Register = () => {
     setLoading(true);
     try {
       await register(name, email, password);
-      toast.success('Account created! Welcome to NiHi 🎉');
+      toast.success('Account created! Welcome to HiNi 🎉');
       navigate('/dashboard');
     } catch (error) {
       toast.error(error.response?.data?.message || 'Registration failed');

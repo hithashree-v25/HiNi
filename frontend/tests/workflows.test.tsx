@@ -10,7 +10,7 @@ import {
   registerSchema,
   requirementSchema,
   taskSchema,
-} from '@nihi/shared';
+} from '@hini/shared';
 import { AuthProvider, getDefaultDashboardPath } from '../src/context/AuthContext';
 import { LandingPage } from '../src/pages/public/LandingPage';
 import { LoginPage } from '../src/pages/auth/LoginPage';
@@ -34,7 +34,7 @@ function provideBrowserStorageMock() {
   });
 }
 
-describe('NiHi Frontend Architecture & Workflow Tests', () => {
+describe('HiNi Frontend Architecture & Workflow Tests', () => {
   beforeEach(() => {
     provideBrowserStorageMock();
     vi.restoreAllMocks();
@@ -47,7 +47,7 @@ describe('NiHi Frontend Architecture & Workflow Tests', () => {
     expect(getDefaultDashboardPath('guest')).toBe('/');
   });
 
-  it('renders Public Landing, Login, Register, and Vendor Directory pages with NiHi design tokens', () => {
+  it('renders Public Landing, Login, Register, and Vendor Directory pages with HiNi design tokens', () => {
     const landingHtml = renderToStaticMarkup(
       <MemoryRouter initialEntries={['/']}>
         <AuthProvider>
@@ -55,7 +55,7 @@ describe('NiHi Frontend Architecture & Workflow Tests', () => {
         </AuthProvider>
       </MemoryRouter>
     );
-    expect(landingHtml).toContain('NiHi');
+    expect(landingHtml).toContain('HiNi');
     expect(landingHtml).toContain('Start Planning');
     expect(landingHtml).toContain('Explore Vendors');
 
@@ -66,7 +66,7 @@ describe('NiHi Frontend Architecture & Workflow Tests', () => {
         </AuthProvider>
       </MemoryRouter>
     );
-    expect(loginHtml).toContain('Sign in to NiHi');
+    expect(loginHtml).toContain('Sign in to HiNi');
     expect(loginHtml).toContain('Organizer');
     expect(loginHtml).toContain('Planner');
     expect(loginHtml).toContain('Vendor');
@@ -120,7 +120,7 @@ describe('NiHi Frontend Architecture & Workflow Tests', () => {
     expect(
       registerSchema.safeParse({
         name: 'Aditi Rao',
-        email: 'aditi@nihi.com',
+        email: 'aditi@hini.com',
         password: 'Password123!',
         role: 'individual_organizer',
       }).success

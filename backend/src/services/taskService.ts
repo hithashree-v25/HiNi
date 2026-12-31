@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 import { Task, ITask } from '../models/Task.js';
-import { TaskStatus, TaskPriority } from '@nihi/shared';
+import { TaskStatus, TaskPriority } from '@hini/shared';
 
 export class TaskService {
   public async getEventTasks(eventId: string | mongoose.Types.ObjectId): Promise<ITask[]> {

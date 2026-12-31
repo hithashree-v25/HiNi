@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const TOKEN_KEY = 'nihi_token';
+const TOKEN_KEY = 'hini_token';
 
 export const api = axios.create({
   baseURL: '/api',

@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { AvailabilitySlot, AvailabilityStatus } from '@nihi/shared';
+import { AvailabilitySlot, AvailabilityStatus } from '@hini/shared';
 
 export interface IVendorAvailability extends Document {
   vendorId: mongoose.Types.ObjectId;

@@ -1,7 +1,7 @@
 {
-  "name": "nihi-backend",
+  "name": "hini-backend",
   "version": "1.0.0",
-  "description": "NiHi Event Management Platform - Modular Monolith Backend API",
+  "description": "HiNi Event Management Platform - Modular Monolith Backend API",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
-    "@nihi/shared": "*",
+    "@hini/shared": "*",
     "bcryptjs": "^2.4.3",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",

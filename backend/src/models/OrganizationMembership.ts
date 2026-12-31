@@ -1,5 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
-import { OrgMemberRole } from '@nihi/shared';
+import { OrgMemberRole } from '@hini/shared';
 
 export interface IOrganizationMembership extends Document {
   organizationId: mongoose.Types.ObjectId;

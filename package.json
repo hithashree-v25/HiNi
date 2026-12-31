@@ -1,7 +1,7 @@
 {
-  "name": "nihi-platform",
+  "name": "hini-platform",
   "version": "1.0.0",
-  "description": "NiHi — Complete Full-Stack Event Management Platform",
+  "description": "HiNi — Complete Full-Stack Event Management Platform",
   "private": true,
   "workspaces": [
     "shared",
@@ -26,8 +26,8 @@
     "vendor-matching",
     "budget-ledger",
     "rsvp",
-    "nihi"
+    "hini"
   ],
-  "author": "NiHi Team",
+  "author": "HiNi Team",
   "license": "MIT"
 }

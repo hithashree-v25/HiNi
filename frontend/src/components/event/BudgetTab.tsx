@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CreditCard, ShieldCheck } from 'lucide-react';
-import { SERVICE_CATEGORIES, formatCurrency, toMinorUnits } from '@nihi/shared';
+import { SERVICE_CATEGORIES, formatCurrency, toMinorUnits } from '@hini/shared';
 import toast from 'react-hot-toast';
 import { budgetApi } from '../../api/endpoints';
 import { extractErrorMessage } from '../../api/client';

@@ -9,7 +9,7 @@ import {
 import { authenticate } from '../middleware/auth.js';
 import { requireEventAccess } from '../middleware/rbac.js';
 import { validateBody } from '../middleware/validate.js';
-import { taskSchema } from '@nihi/shared';
+import { taskSchema } from '@hini/shared';
 
 const router = Router();
 

@@ -13,7 +13,7 @@ import {
 import { authenticate } from '../middleware/auth.js';
 import { requireRole, requireEventAccess } from '../middleware/rbac.js';
 import { validateBody } from '../middleware/validate.js';
-import { bookingRequestSchema, quotationSubmitSchema } from '@nihi/shared';
+import { bookingRequestSchema, quotationSubmitSchema } from '@hini/shared';
 
 const router = Router();
 

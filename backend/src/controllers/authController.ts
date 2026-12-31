@@ -65,7 +65,7 @@ export const register = async (req: Request, res: Response) => {
         contactName: name,
         phone: phone || '+91 00000 00000',
         email: user.email,
-        description: 'New NiHi vendor partner. Update your profile and service packages to receive booking requests.',
+        description: 'New HiNi vendor partner. Update your profile and service packages to receive booking requests.',
         serviceCategories: ['other'],
         cities: ['Bengaluru'],
         status: 'active'

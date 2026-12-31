@@ -10,7 +10,7 @@ import {
   VendorMatchScore,
   ServiceCategory,
   AvailabilityStatus
-} from '@nihi/shared';
+} from '@hini/shared';
 
 export class VendorMatchingService {
   /**

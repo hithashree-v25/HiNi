@@ -14,7 +14,7 @@ import {
   TaskStatus,
   UserRole,
   VendorMatchScore
-} from '@nihi/shared';
+} from '@hini/shared';
 
 export interface AuthUser {
   id: string;

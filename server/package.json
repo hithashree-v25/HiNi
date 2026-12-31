@@ -1,7 +1,7 @@
 {
-  "name": "nihi-server",
+  "name": "hini-server",
   "version": "1.0.0",
-  "description": "NiHi Event Management Platform - Backend API",
+  "description": "HiNi Event Management Platform - Backend API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

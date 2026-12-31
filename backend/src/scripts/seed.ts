@@ -31,14 +31,14 @@ export async function runSeed() {
   }
 
   await connectDB();
-  console.log('🌱 Starting idempotent seed process for NiHi platform...\n');
+  console.log('🌱 Starting idempotent seed process for HiNi platform...\n');
 
   const salt = await bcrypt.genSalt(10);
   const commonPasswordHash = await bcrypt.hash('Password123!', salt);
 
   // 1. Seed Users (Deterministic Upsert)
   const organizer = await User.findOneAndUpdate(
-    { email: 'organizer@nihi.com' },
+    { email: 'organizer@hini.com' },
     {
       $set: {
         name: 'Aditi Rao',
@@ -52,7 +52,7 @@ export async function runSeed() {
   );
 
   const planner = await User.findOneAndUpdate(
-    { email: 'planner@nihi.com' },
+    { email: 'planner@hini.com' },
     {
       $set: {
         name: 'Vikramaditya Oberoi',
@@ -66,7 +66,7 @@ export async function runSeed() {
   );
 
   const guestUser = await User.findOneAndUpdate(
-    { email: 'guest@nihi.com' },
+    { email: 'guest@hini.com' },
     {
       $set: {
         name: 'Rohan Verma',
@@ -715,7 +715,7 @@ export async function runSeed() {
 
   // 10. Seed Notifications
   await Notification.findOneAndUpdate(
-    { recipientUserId: organizer._id, title: 'Welcome to NiHi' },
+    { recipientUserId: organizer._id, title: 'Welcome to HiNi' },
     {
       $set: {
         message: 'Your event "Aarav & Meera\'s Royal Wedding" has been set up with connected budgeting.',
@@ -743,7 +743,7 @@ export async function runSeed() {
   const totalLedgerEntries = await BudgetLedgerEntry.countDocuments();
 
   console.log('====================================================');
-  console.log('✅ NIHI DATABASE SEEDING COMPLETED SUCCESSFULLY');
+  console.log('✅ HINI DATABASE SEEDING COMPLETED SUCCESSFULLY');
   console.log('====================================================');
   console.log(`📊 Designated Sample Events:    ${totalEvents} (Required: 3)`);
   console.log(`🏢 Designated Sample Vendors:   ${totalVendors} (Required: 8)`);
@@ -753,10 +753,10 @@ export async function runSeed() {
   console.log(`💳 Seeded Financial Entries:   ${totalLedgerEntries}`);
   console.log('====================================================');
   console.log('🔑 Development Login Credentials:');
-  console.log('   - Organizer: organizer@nihi.com / Password123!');
-  console.log('   - Planner:   planner@nihi.com   / Password123!');
+  console.log('   - Organizer: organizer@hini.com / Password123!');
+  console.log('   - Planner:   planner@hini.com   / Password123!');
   console.log('   - Vendor:    catering@saffronroyal.com / Password123!');
-  console.log('   - Guest:     guest@nihi.com     / Password123!');
+  console.log('   - Guest:     guest@hini.com     / Password123!');
   console.log('====================================================\n');
 
   if (totalEvents !== 3) {
