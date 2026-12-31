@@ -6,6 +6,9 @@ let socketInstance: Socket | null = null;
 export function getSocket(): Socket | null {
   const token = getAuthToken();
   if (!token) return null;
+  if (import.meta.env.PROD && !import.meta.env.VITE_SOCKET_URL) {
+    return null;
+  }
 
   if (!socketInstance) {
     const socketUrl = (

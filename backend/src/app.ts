@@ -46,7 +46,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Static uploads serving
-app.use('/uploads', express.static(path.resolve(process.cwd(), config.storageLocalDir)));
+const uploadsDir = process.env.VERCEL
+  ? path.resolve('/tmp', config.storageLocalDir)
+  : path.resolve(process.cwd(), config.storageLocalDir);
+app.use('/uploads', express.static(uploadsDir));
+app.use('/api/uploads', express.static(uploadsDir));
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {

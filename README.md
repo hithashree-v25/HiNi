@@ -102,16 +102,27 @@ npm run test:frontend
 
 ---
 
-## Production Deployment (MongoDB Atlas + Render + Vercel)
+## Production Deployment
 
+### Option A: All-in-One on Vercel + MongoDB Atlas (No Render Account Needed)
 1. **Database (MongoDB Atlas):**
-   - Create a free M0 cluster on MongoDB Atlas, create a database user, allow network access (`0.0.0.0/0` for Render), and copy your `MONGO_URI`.
-   - To seed your Atlas database once: set `MONGO_URI` and `ALLOW_PROD_SEED=true` and run `npm run seed`.
-2. **Backend (Render via `render.yaml`):**
-   - Connect `https://github.com/hithashree-v25/HiNi` on Render as a Blueprint (or Web Service).
-   - Build command: `npm install && npm run build:shared && npm run build:backend`
-   - Start command: `npm run start -w backend`
-   - Set `MONGO_URI` (Atlas URI) and `CLIENT_URL` (your Vercel URL, e.g. `https://hini.vercel.app`).
-3. **Frontend (Vercel via `vercel.json`):**
-   - Import `https://github.com/hithashree-v25/HiNi` on Vercel keeping **Root Directory** as `.` (repository root). Vercel automatically reads `vercel.json` (`buildCommand`: `npm run build:shared && npm run build:frontend`, `outputDirectory`: `frontend/dist`, and SPA rewrites).
-   - Set Environment Variables: `VITE_API_BASE_URL` and `VITE_SOCKET_URL` to your Render backend URL (e.g. `https://hini-backend.onrender.com`).
+   - Create a free M0 cluster on https://www.mongodb.com/atlas, create a DB user, allow network access (`0.0.0.0/0`), and copy your `MONGO_URI`.
+   - Seed your Atlas database once from your terminal: `MONGO_URI="<your-atlas-uri>" ALLOW_PROD_SEED=true npm run seed`.
+2. **Full-Stack on Vercel (Frontend + `/api` Serverless Backend via `api/[...path].ts` & `vercel.json`):**
+   - Import `https://github.com/hithashree-v25/HiNi` into your Vercel project **`hini`** (keep Root Directory as `.`).
+   - Add Environment Variables in Vercel:
+     - `NODE_ENV` = `production`
+     - `MONGO_URI` = `<your-atlas-uri>`
+     - `JWT_SECRET` = `<long-random-secret>`
+     - `CLIENT_URL` = `https://<your-vercel-domain>.vercel.app`
+     - `PAYMENT_PROVIDER` = `simulated`
+     - `EMAIL_PROVIDER` = `development`
+     - `SMS_PROVIDER` = `development`
+     - `WHATSAPP_PROVIDER` = `development`
+     - `STORAGE_PROVIDER` = `local`
+   - Deploy! Both the React UI and `/api/*` Express routes serve from the same Vercel URL (note: Socket.IO live sockets and persistent local disk uploads require a long-running Node host or S3).
+
+### Option B: Split Hosting (MongoDB Atlas + Render Backend + Vercel Frontend)
+1. **Database:** MongoDB Atlas M0 cluster.
+2. **Backend (Render via `render.yaml`):** Connect `https://github.com/hithashree-v25/HiNi` on Render, set `MONGO_URI` and `CLIENT_URL`.
+3. **Frontend (Vercel):** Set `VITE_API_BASE_URL` and `VITE_SOCKET_URL` to your Render backend URL.

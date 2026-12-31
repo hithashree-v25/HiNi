@@ -14,7 +14,8 @@ export class StorageAdapter {
   private localDir: string;
 
   constructor() {
-    this.localDir = path.resolve(process.cwd(), config.storageLocalDir);
+    const baseDir = process.env.VERCEL ? '/tmp' : process.cwd();
+    this.localDir = path.resolve(baseDir, config.storageLocalDir);
     if (!fs.existsSync(this.localDir)) {
       fs.mkdirSync(this.localDir, { recursive: true });
     }
